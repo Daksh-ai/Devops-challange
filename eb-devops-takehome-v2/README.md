@@ -34,3 +34,5 @@ kubectl -n debug-lab logs <pod-name> --all-containers
 kubectl -n debug-lab get events --sort-by=.lastTimestamp
 kubectl -n debug-lab get endpoints
 kubectl auth can-i list pods -n debug-lab --as=system:serviceaccount:debug-lab:reporter
+
+in this Assignment, I have used an AI tool (Claude, Chatgpt) to help me write and prepare the scripts, but the work and final output have been reviewed and understood by me.
